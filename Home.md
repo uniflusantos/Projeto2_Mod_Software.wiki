@@ -2,10 +2,11 @@
 
 ## Diagrama de Casos de Uso
 
-
-![use_cases](https://github.com/user-attachments/assets/5449e86e-3d11-41d3-82ab-ee6f683d7975)
+<img width="2092" height="580" alt="casos_uso" src="https://github.com/user-attachments/assets/93a79121-c199-45b6-b81b-9f657746fb78" />
 
 ## Diagrama de Classes
 
-<img width="2191" height="1693" alt="classes" src="https://github.com/user-attachments/assets/841a7667-f76e-417d-b360-c3903773e93a" />
+<img width="2006" height="1502" alt="diagrama_classes" src="https://github.com/user-attachments/assets/73d28012-fa20-49e7-a532-0ca5c7c9f197" />
+
+## Diagramas de Sequência
 
