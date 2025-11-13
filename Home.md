@@ -1,5 +1,7 @@
 # Projeto 2 de Modelagem de Software - Sistema de Elevadores
 
+OBS: Algumas imagens podem ficar distorcidas na preview do Github, mas ficam normais se abertas em uma nova aba.
+
 ## Diagrama de Casos de Uso
 
 <img width="2092" height="580" alt="casos_uso" src="https://github.com/user-attachments/assets/93a79121-c199-45b6-b81b-9f657746fb78" />
@@ -44,11 +46,10 @@
 <img width="1561" height="2537" alt="seq11" src="https://github.com/user-attachments/assets/4d661705-ae14-498a-ba94-4c3966e30464" />
 
 ### Diagrama 12 - Consultar Logs de Auditoria
-<img width="1183" height="1201" alt="seq12" src="https://github.com/user-attachments/asse
+<img width="1183" height="1201" alt="seq12" src="https://github.com/user-attachments/assets/ef121726-e716-4f8a-8db7-38e4b427e0ef" />
 
 ### Diagrama 13 - Exportar Relatório de Auditoria
 <img width="1494" height="1077" alt="seq13" src="https://github.com/user-attachments/assets/df516e55-e648-4ed5-af07-7ce66b2db3fb" />
-ts/34585b53-5aa2-4125-9f9b-e40e011181c0" />
 
 ## Diagramas de Estado
 
