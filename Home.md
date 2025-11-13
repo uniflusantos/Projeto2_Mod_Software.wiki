@@ -2,9 +2,9 @@
 
 ## Diagrama de Casos de Uso
 
-![casos_uso](https://github.com/user-attachments/assets/cdbc1046-98f8-4de4-b806-1731c2dfbfc3)
+
+![use_cases](https://github.com/user-attachments/assets/5449e86e-3d11-41d3-82ab-ee6f683d7975)
 
 ## Diagrama de Classes
 
-
-![classes](https://github.com/user-attachments/assets/6d80a1f4-6ae5-4be9-b921-9de7b2a648a1)
+![diagrama_classes](https://github.com/user-attachments/assets/6c96cfdf-5750-4bf7-98e5-9f4f7e03f2eb)
