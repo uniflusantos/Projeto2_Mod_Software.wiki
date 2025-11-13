@@ -7,4 +7,5 @@
 
 ## Diagrama de Classes
 
-![diagrama_classes](https://github.com/user-attachments/assets/6c96cfdf-5750-4bf7-98e5-9f4f7e03f2eb)
+<img width="2191" height="1693" alt="classes" src="https://github.com/user-attachments/assets/841a7667-f76e-417d-b360-c3903773e93a" />
+
